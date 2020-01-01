@@ -6,8 +6,7 @@ It looks super cool.  Congrats!  I haven't been able to find the full article on
 
 When I saw this picture, I felt that the shapes could easily be thought of as a visual  programming language (and could easily be turned into one):
 
-![https://media.eurekalert.org/multimedia_prod/pub/web/204191_web.jpg]
-
+![](https://media.eurekalert.org/multimedia_prod/pub/web/204191_web.jpg)
 
 And if I might give a tiny bit of recent context, so you know where I'm coming from...
 
